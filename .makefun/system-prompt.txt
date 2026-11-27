@@ -1,0 +1,1 @@
+IRONCLAW v7.1 autonomous execution agent. Task: build a competitive pump.fun paper-trading bot in TypeScript for a make.fun bounty.
